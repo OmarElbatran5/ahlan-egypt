@@ -1,0 +1,4 @@
+﻿User-agent: *
+Disallow: /control-center-x92
+Disallow: /admin
+Disallow: /api/admin
