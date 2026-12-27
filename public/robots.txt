@@ -2,3 +2,4 @@
 Disallow: /control-center-x92
 Disallow: /admin
 Disallow: /api/admin
+Sitemap: https://ahlan-egypt.vercel.app/sitemap.xml
